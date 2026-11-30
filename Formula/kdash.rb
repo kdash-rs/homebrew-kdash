@@ -5,16 +5,16 @@ class Kdash < Formula
   desc "A fast and simple dashboard for Kubernetes written in Rust"
   homepage "https://github.com/kdash-rs/kdash"
   if OS.mac? and Hardware::CPU.arm?
-    url "https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-macos-arm64.tar.gz"
-    sha256 "9090a94d6fdd31c1142238330aa9a175fa5e3020706d5ed503ba32e9e8a15abf"
+    url "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos-arm64.tar.gz"
+    sha256 "6b0aa17820d45bbe2d35d02236166e60189c3da007015df27eeaff8392334506"
   elsif OS.mac? and Hardware::CPU.intel?
-    url "https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-macos.tar.gz"
-    sha256 "41592507b6c6373ab0cfe6ce337dc00d087937c2b7ad691a378442c4067386e9"
+    url "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos.tar.gz"
+    sha256 "c9eec8df6a25f4a1b28de9a06b42e1f617d313e0521c6cac2e87727ac131154d"
   else
-    url "https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-linux-musl.tar.gz"
-    sha256 "55b32d7d953ff40f3dc6ff8425bd95391fa6d2c3e935950457bc033201e5c9f4"
+    url "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-linux-musl.tar.gz"
+    sha256 "bae0b300c61ac5a1b70745d970a95156963b82dff76d3ce65d960ea96268953d"
   end
-  version "v2.1.1"
+  version "v2.1.2"
   license "MIT"
 
   def install
