@@ -11,13 +11,15 @@ A simple terminal dashboard for Kubernetes built with Rust
 
 **This repo holds Homebrew Tap and Formula for [KDash](https://github.com/kdash-rs/kdash)**
 
-# Install with
+KDash is in the official Homebrew repository. Install it with:
 
 ```
-brew tap kdash-rs/kdash
 brew install kdash
+```
 
-# If you need to be more specific, use:
+This tap is a backup. Use it if the official formula lags behind:
+
+```
 brew install kdash-rs/kdash/kdash
 ```
 
